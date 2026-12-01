@@ -1,0 +1,112 @@
+{
+  "fonte_checkpoint_pt": {
+    "autor": "Florian Leuerer",
+    "repositorio": "https://github.com/floleuerer/fastai_ulmfit#pretrained-models",
+    "url": "https://meansqua.red/files/ulmfit/ulmfit_ptwiki.tgz",
+    "sha256_arquivo_completo": "16cb1f7920b6db1c0e7cd99e8e408f8573e8dbac1957dbc3af5aef5343bbbf9f",
+    "direcao": "forward"
+  },
+  "origem": {
+    "v4": "TogetHER_V4_FineTuning.zip",
+    "v5": "TogetHER_V5_FineTuning.zip",
+    "pares04": "TogetHER_04_Pares_e_Resultados.zip",
+    "pesos_v4": "v4_womv6y4_.zip",
+    "pesos_final": "TogetHER_06_Teste_Pesos_e_Resultados.zip"
+  },
+  "v4": {
+    "seed": 42,
+    "max_tokens": 128,
+    "sha256_divisoes": {
+      "treino": "69cb114251d26232658dd685f687b646d8cd0b08f545ac8bd0a7913858ba0662",
+      "validacao": "913b08ad0b11de9339888e6f90d1a4b13bde5827cc082c0fa457c5cda12985bf"
+    },
+    "config": {
+      "lm_epocas": 1,
+      "lm_lr": 0.0001,
+      "supervisionado_epocas": 4,
+      "lote": 16,
+      "lote_validacao": 32,
+      "paciencia": 2,
+      "encoder_lr": 1e-05,
+      "cabeca_lr": 0.001
+    },
+    "checkpoint": {
+      "epoca": 3,
+      "limiar": 0.3518143892288208,
+      "macro_f1": 0.9680474299375988,
+      "f1_toxico": 0.9688686408504176,
+      "f1_valido": 0.9672262190247801,
+      "falsos_positivos": 37,
+      "falsos_negativos": 4,
+      "taxa_falsos_positivos": 0.05763239875389408,
+      "recall_toxico": 0.9937694704049844,
+      "precisao_toxico": 0.9451851851851852
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu130"
+  },
+  "final": {
+    "seed": 42,
+    "config": {
+      "epochs": 4,
+      "pairs_per_batch": 12,
+      "replay_per_class": 4,
+      "lr_encoder": 0.0002,
+      "lr_head": 0.0008,
+      "margin": 0.5,
+      "peso_ranking": 0.6
+    },
+    "checkpoint": {
+      "modelo": "entropia_e_ranking",
+      "semente": 42,
+      "epoca": 4,
+      "limiar": -0.2384764850139618,
+      "perda_media": 1.1163698752721152,
+      "n": 154,
+      "macro_f1": 0.641309602285212,
+      "fp": 42,
+      "fn": 11,
+      "tn": 35,
+      "tp": 66,
+      "fpr": 0.5454545454545454,
+      "recall": 0.8571428571428571,
+      "precisao": 0.6111111111111112,
+      "auc": 0.7341878900320459
+    },
+    "piso_recall_publicado": 0.85,
+    "device": "cpu",
+    "torch": "2.6.0+cpu"
+  },
+  "teste_inedito_sha256": "99f22fd36be1c27833bf4adc2980c39ae7c4e672399af225cf2c0750b237d34b",
+  "arquivos_sha256": {
+    "dados/v4_treino.csv": "694499bd8b6cc90908c66608ca4c85b51a81960ef7de82cdb9479e24bc2bca94",
+    "dados/v4_validacao.csv": "01a7c87b075ac88317eae52afd00659c293ce49cd78c3a89c913023d8354a4ba",
+    "dados/v4_teste_reservado.csv": "e428ab01c7337368140e24c1fef31bd796c6e42b962cd1d730fd1f65fa9d9a9a",
+    "dados/v4_desafio_90_10.csv": "6ae938a93580e4c3b02509c758df1f8ec9864e90a8e52f1a17b52b73ec39aab4",
+    "dados/v4_focal.csv": "228b8f8b4b94e5791f61323db2596c868a8561dcb27ea41e33d6cec94081cad4",
+    "dados/acrescimos_v5_treino.csv": "154672acffa9a9e397e63cb107d841baf93615a096a5ce1b67bf15b319efa971",
+    "dados/pares04_treino.csv": "6775601b232f446e89af050390fb19b714524d4501432d919e577999492468c5",
+    "dados/acrescimos_v5_validacao.csv": "f880887d360e8a578f9a56cad4d640c382f2587e73e5206ca3ac1edd6402e762",
+    "dados/pares04_validacao.csv": "e8c7b81690684fe1800ada7474222406ce64d30a54023af16365a4a239fe79d8",
+    "dados/revisao_informada_treino.csv": "04f8bf6b7f355a6f17745eb7129cf9d1770a211ae92bc5df369b50165b5c466f",
+    "dados/revisao_informada_validacao.csv": "f25ab1b87656d7cd3986cf2ac307f1b2cab9b99807980733288b5301a3486dfe",
+    "dados/teste_inedito.csv": "99f22fd36be1c27833bf4adc2980c39ae7c4e672399af225cf2c0750b237d34b",
+    "tokenizador/vocabulario.json": "fb482119f1f61711c102f1843f988c9fe4fc93f7477ea3a9b31c55dbb0c685a1",
+    "tokenizador/spm.model": "54e023146c447f1b6dd51887aaec19533d522d8029afedb5dad3a72628c1d156",
+    "pesos/ulmfit_portugues.pth": "98dc24c6e98730f35744137bb12a874b024ce85ea41df00a49800b79866bd375",
+    "pesos/awd_lstm_v4.pth": "a9c4827464b197cf3b3a9d0830e8786773ead78720ff01658618d0603977ed60",
+    "pesos/awd_lstm_final.pth": "8d365349f7817ea8a27cfb000bb83e31f56a0154c4c6d95cff289bf6c4de91c4",
+    "referencia/historico_v4.csv": "330cc9eaa8491aaf71534f015d66a125fb44abb3ad8acf4800cdab4b12467612",
+    "referencia/previsoes_validacao_v4.csv": "a0b1d856b4740616dd12da5058b3643001d8dd719854b5eb8d4c9e8bcc352ab4",
+    "referencia/avaliacao_v4/teste_reservado_v4.csv": "f6ed54691a6570ebc126c1fbc2dbf621cdf47d64fed4ef1cf1c1b784f767ded2",
+    "referencia/avaliacao_v4/desafio_90_10.csv": "551d413ce4094d55d6cf49837f617239e13773d7a1c8bbbd60675f272ad486b6",
+    "referencia/avaliacao_v4/focal_v4.csv": "59114995935baa0e12e8f5c73757c5bec341f9a6abd767d070338dcf1d2d55ee",
+    "referencia/avaliacao_v4/integrated_gradients_resumo.csv": "0a23b07e9e4c65bdeaaec27490b81b58cdbda47fc282474274e9e4ee2f7bf838",
+    "referencia/avaliacao_v4/integrated_gradients_falso_positivo.csv": "e72f93377d8b486efb09f3309219aaf8be7cf0aaa8ca331bc0cb1142423461e3",
+    "referencia/historico_ranking.csv": "1d11307e854178bd70efa8b2b283f4a6443bfc6e5583722b6bb0397c788539a4",
+    "referencia/metricas.csv": "cf531de70f53442c9dcb1ae5e04d1e19ddba6549ab7fcb32e6f930bcf5f9ff40",
+    "referencia/previsoes_por_id.csv": "aabd9b0ed0a0724e1f3f132f8d3e0325236465c9a14d1b749b7dbdc5678002a9",
+    "referencia/metricas_por_comprimento.csv": "45d4afcccc90ef6c4b71152c6be239dcf3277d92800a1b1e175dd303c00215ad",
+    "referencia/intervalos_bootstrap.csv": "988506c4866ed343e0fdcd475b437247c042ebf9c0827964b2ab9cfed02037fa"
+  }
+}
