@@ -67,8 +67,13 @@ O repositório contém os notebooks utilizados nos experimentos, arquivos relaci
 | `TogetHER_Comparacao_Quatro_Modelos.ipynb` | Comparação entre os quatro modelos avaliados |
 | `TogetHER_Naive_Bayes.ipynb` | Notebook de implementação e experimentação com Naive Bayes |
 | `TogetHER_LightGBM.ipynb` | Notebook de experimentação com LightGBM |
+| `TogetHER_BERTimbau_fine_tuning.ipynb` | Treina o modelo com os dados do TogetHER |
+| `TogetHER_BERTimbau_avaliacao.ipynb` | Avalia o modelo e gera as métricas |
 | `TogetHER_Previsoes_Comparacao.zip` | Arquivos relacionados às previsões e comparações dos modelos |
 | `Arquivos para o LightGBM.zip` | Arquivos utilizados nos experimentos com LightGBM |
+| `Arquivos para o Naive Bayes.zip` | Arquivos utilizados nos experimentos com Naives Bayes |
+| `Arquivos para o BERTimbau.zip` | Arquivos utilizados nos experimentos com BERTimbau |
+|`TogetHER_AWD_LSTM_Treino_e_Avaliacao` | Arquivos utilizados nos experimentos com AWD-LSTM |
 
 ## Resultados e conclusões
 
