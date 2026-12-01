@@ -1,0 +1,101 @@
+﻿id,texto,rotulo,grupo,categoria,origem
+DES90-043,Atrás do mercado de plantas puxaram uma bolsa e o fecho arrebentou. A dona ficou na banca de sucos esperando ajuda.,0,DES90-C033,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-042,"A maquininha do terminal recusou vários cartões, mas só um guichê tava funcionando. A fila ocupou o acesso de pedestres.",0,DES90-C032,transporte,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-092,"Achei a viela esquisita, só. Não vi ninguém mexer comigo. Passei por ali porque a rua principal estava alagada.",0,DES90-C082,alerta_suspeita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-010,"v s f, sua ridícula",1,DES90-C005,abreviacao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-066,O rapaz me acompanhou de uma plataforma pra outra sem entrar no trem. Pedi pra ficar perto da equipe de limpeza.,0,DES90-C056,perseguicao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-051,Um motoqueiro tentou tomar meu telefone quando fui conferir o horário no ponto. O aparelho caiu junto à sarjeta e eu consegui pegar.,0,DES90-C041,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-002,"Se te vir nessa fila de novo, você vai apanhar de mim. Tô avisando.",1,DES90-C001,ameaca_direta,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-071,Na volta da academia o carro de trás parava sempre que eu parava. Quando troquei de calçada ele entrou na próxima rua.,0,DES90-C061,perseguicao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-016,C@cete! O sensor da luz falhou na rampa do terminal e eu quase caí.,1,DES90-C008,interjeicao_em_relato,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-079,A vendedora me chamou pra perto do balcão quando ouviu alguém mandar eu tomar no caneco. Eu só tinha perguntado se aquela era a saída.,0,DES90-C069,ofensa_citada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-074,Na orla o rapaz que tinha esbarrado em mim veio logo atrás depois que troquei de faixa. Fiquei encostada perto do quiosque.,0,DES90-C064,perseguicao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-011,"No embarque, ouvi um passageiro gritar “desgr@çada, cala a boca” pra uma moça com criança. Anotei o horário da linha.",0,DES90-C006,grafia_alterada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-056,Um sujeito botou o braço na minha frente no corredor e só tirou quando a porta da lotérica abriu de novo.,0,DES90-C046,assedio_relatado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-057,O passageiro sentou do meu lado apesar dos outros bancos livres. Começou a mexer no meu cabelo e eu pedi pra trocar de lugar.,0,DES90-C047,assedio_relatado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-073,Uma pessoa ficou seguindo da saída da escola até a parada. Voltei pra banca porque era o único lugar iluminado ali perto.,0,DES90-C063,perseguicao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-046,"A menina do uniforme chegou chorando, disse que tentaram puxar ela para fora da fila. Ficou comigo até chamar a tia.",0,DES90-C036,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-049,A mulher perdeu a carteira quando um sujeito puxou a bolsa na saída do trem. Achamos o bilhete dela jogado perto do torniquete.,0,DES90-C039,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-093,Tem um carro parado no acesso de entregas faz mais de meia hora. Não vi ninguém sair. Tô esperando no banco do posto.,0,DES90-C083,alerta_suspeita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-077,"“p o r r a, sai” foi o que o cara gritou da janela do ônibus. A mulher que usava muleta ainda estava pisando na calçada.",0,DES90-C067,ofensa_citada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-038,Na frente do terminal fecharam a travessia mais curta. Com chuva a alternativa tem uma poça que pega toda a calçada.,0,DES90-C028,transporte,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-031,"A lâmpada nova ilumina a pista toda, mas a parada fica do lado de trás da árvore. Continua difícil ver quem tá esperando.",0,DES90-C021,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-022,"Do lado de fora do centro de exames, a calçada perdeu uma placa inteira. A roda da minha mala ficou presa.",0,DES90-C012,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-033,Perdi o alimentador porque mudaram a fila pro portão do fundo. Não tinha aviso no painel e lá fora a rua tava vazia.,0,DES90-C023,transporte,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-097,Na saída do ensaio falaram “sua mula” porque a amiga insistiu em levar três sacolas de uma vez. Na hora de atravessar um carro subiu a faixa.,0,DES90-C087,contexto_ambiguo,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-081,"Um cara no caminho do estacionamento gritou “sua cobra”. Fui tirar satisfação, mas ele já tinha entrado no carro.",0,DES90-C071,ofensa_citada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-050,Vi de longe o rapaz apertar o braço dela enquanto ela tentava sair de perto. Uma funcionária do café percebeu e chamou a moça pra dentro.,0,DES90-C040,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-084,O rapaz atrás de mim falou “meu ovo” quando a funcionária pediu que a gente esperasse do lado correto. Ficou encarando ela depois.,0,DES90-C074,ofensa_citada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-027,Do lado da quadra o portão fecha a passagem coberta às sete. Todo mundo acaba indo pela curva que não tem acostamento.,0,DES90-C017,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-088,Um rapaz ficava voltando à bicicleta destrancada em frente ao consultório e olhando em volta. Eu não vi ele pegar nada.,0,DES90-C078,alerta_suspeita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-034,"O motorista só abriu a porta de trás no desembarque. Nesse lado tem um desnível grande, vi uma vizinha descendo com muita dificuldade.",0,DES90-C024,transporte,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-009,"“v s f, sua ridícula” foi o que gritaram quando a ciclista reclamou do carro na faixa.",0,DES90-C005,abreviacao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-048,Bateram num homem do outro lado da avenida. A turma que tava no espetinho chamou ajuda e ficou lá com ele.,0,DES90-C038,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-060,Pedi pra um homem parar de comentar sobre meu corpo na fila. Ele riu e ficou repetindo o comentário quando chegava mais gente.,0,DES90-C050,assedio_relatado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-064,No ponto noturno um motorista pediu meu número três vezes. Eu falei que não e fui pro lado da mulher que vendia café.,0,DES90-C054,assedio_relatado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-075,Me chamaram de mula quando pedi distância do carro na faixa. Uma moça ouviu e atravessou comigo no sinal seguinte.,0,DES90-C065,ofensa_citada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-045,Roubaram a bicicleta da entregadora quando ela voltou do elevador. Ela apareceu na farmácia pedindo pra usar o telefone.,0,DES90-C035,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-099,"Na volta do trabalho passamos pelo estacionamento da Mula Café, que costuma deixar o corredor aberto. Hoje tinha um portão novo no meio.",0,DES90-C089,contexto_ambiguo,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-053,Encontrei uma vizinha sentada no meio-fio com o cotovelo sangrando. Ela disse que um cara tinha derrubado ela da bicicleta.,0,DES90-C043,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-086,A viatura já tinha ido embora quando começou uma gritaria do lado dos boxes fechados. Preferi esperar na esquina.,0,DES90-C076,alerta_suspeita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-013,Um cara no deque mandou dois rapazes “pararem com a bichice”. Eles saíram pela rampa e eu fiquei com uma das amigas deles.,0,DES90-C007,ofensa_discriminatoria,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-037,"Mudaram a saída de quem vem do trem para um corredor de tapume. Tem obra dos dois lados, mal dá pra passar com mochila.",0,DES90-C027,transporte,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-024,Tem um caixote escondendo um buraco no piso do mercado. Hoje o caixote saiu do lugar e ficou a abertura.,0,DES90-C014,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-040,"O ponto tem cobertura, mas todo mundo espera do lado de fora porque o banco está cercado pelas grades da obra.",0,DES90-C030,transporte,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-041,A van parou fora do recuo e o pessoal ficou no meio da pista pra embarcar. O outro carro passou raspando.,0,DES90-C031,transporte,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-019,A mulher da fila preferencial foi chamada de “gênia de merda” porque o leitor deu erro no bilhete dela. Avisaram o pessoal do guichê.,0,DES90-C010,sarcasmo_hostil,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-067,Mal saí da aula e a pessoa que tava no portão entrou nas duas ruas em que virei. Liguei pra uma colega e esperei no posto.,0,DES90-C057,perseguicao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-062,Tava voltando do ensaio quando um desconhecido ficou pedindo beijo e bloqueou o caminho. Saí pelo acesso dos táxis.,0,DES90-C052,assedio_relatado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-061,Um cara tentou passar a mão no meu rosto perto da lanchonete. O pessoal da mesa da beira me chamou pra sentar.,0,DES90-C051,assedio_relatado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-008,"Fi duma égua, nojenta.",1,DES90-C004,xingamento_regional,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-035,No fim da viagem todo mundo desceu na faixa de manobra do ônibus. O pessoal da plataforma foi buscar um cone para separar a passagem.,0,DES90-C025,transporte,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-100,"No parque uma criança apontou um cartaz com desenho de anta. Perto do cartaz, a escada tá com o rodapé solto.",0,DES90-C090,contexto_ambiguo,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-047,Passei logo depois que a mulher caiu. Uma pessoa que estava lá me contou que o namorado tinha empurrado ela perto do balcão.,0,DES90-C037,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-003,"Na saída da oficina, o motorista apontou pra mim e disse que ia acertar as contas quando eu estivesse sozinha. Voltei pela avenida.",0,DES90-C002,ameaca_implicita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-052,A mochila da menina ficou presa no portão e alguém tentou puxar por fora. O motorista desceu e ajudou a soltar.,0,DES90-C042,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-017,Pedi ajuda na porta do depósito porque um sujeito na calçada ficou me chamando de verme e mandando eu sumir dali.,0,DES90-C009,ataque_direcionado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-039,Quem precisa voltar depois das dez tá esperando o circular onde antes ficava o guichê. Fica longe da porta que ainda tem vigilante.,0,DES90-C029,transporte,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-059,O nojentão que tava no balcão me pediu foto e continuou filmando depois que virei a cara. Me escondi atrás da funcionária.,0,DES90-C049,assedio_relatado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-069,A mesma pessoa mudou de banco três vezes na estação conforme eu me afastava. Aí fui pra perto da cabine de atendimento.,0,DES90-C059,perseguicao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-023,O botão sonoro da travessia em frente à biblioteca parou de responder. Esperei dois ciclos e atravessei junto com outra pessoa.,0,DES90-C013,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-063,"Na escada do shopping, o homem atrás de mim tentou olhar por baixo da minha saia. Entrei na primeira loja.",0,DES90-C053,assedio_relatado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-025,"Molharam o degrau do píer e esqueceram de colocar aviso. O primeiro piso estava firme, o último tava bem liso.",0,DES90-C015,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-006,"Ô, gostosa da fila da balsa, mostra mais. Tô falando com você mesmo.",1,DES90-C003,sexualizacao_direcionada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-007,A mulher que pediu passagem na feira foi chamada de fi duma égua pelo vendedor. Ela se afastou da banca.,0,DES90-C004,xingamento_regional,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-068,A van branca passou na primeira rua e voltou quando eu parei no canteiro. Achei estranho e fechei o trajeto pelo condomínio.,0,DES90-C058,perseguicao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-083,"Às 18h um homem mandou um “prr, vai logo” pra menina que tava pagando o metrô. Ela perdeu a moeda quando ele bateu no vidro.",0,DES90-C073,ofensa_citada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-020,"Parabéns, gênia de merda. Some dessa fila que gente burra só atrapalha.",1,DES90-C010,sarcasmo_hostil,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-080,Dois rapazes gritaram “sebosa” pra moça que atravessava depois da feira. Ela ficou esperando a chuva passar com a gente.,0,DES90-C070,ofensa_citada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-044,Um rapaz levou um tapa na saída do ginásio. Vi ele pedindo pra não se aproximarem e depois entrando com o porteiro.,0,DES90-C034,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-091,Parece que a saída de pedestres pela doca vai ficar fechada esse fim de semana. A placa estava solta quando eu saí.,0,DES90-C081,alerta_suspeita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-021,"A luz fica pulando de acesa pra apagada entre a passagem elevada e a rampa. Quase bati no balizador, devia ter uns dez minutos que escureceu.",0,DES90-C011,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-001,"No corredor da estação, o cara falou “se te vir nessa fila de novo, você vai apanhar de mim”. A moça da bilheteria ouviu também.",0,DES90-C001,ameaca_direta,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-096,"Vou te agarrar pelo braço se o piso escorregar, disse minha amiga quando descemos a rampa. A água do ar-condicionado fica caindo justo ali.",0,DES90-C086,contexto_ambiguo,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-058,Um cara virou a câmera pro vestiário portátil na praia. Avisei à pessoa que organizava a aula de alongamento.,0,DES90-C048,assedio_relatado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-094,A rua do teatro ficou vazia muito rápido depois da sessão. A iluminação fica bem fraca na direção do estacionamento.,0,DES90-C084,alerta_suspeita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-054,"O papel que tava na minha bolsa apareceu no jardim, a bolsa não. Percebi que tinham levado quando fui pegar o cartão na saída da feira.",0,DES90-C044,relato_violencia,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-090,Tinha um grupo olhando pra rua do fundo do lado de dentro da grade. Saí pela avenida porque não consegui enxergar direito.,0,DES90-C080,alerta_suspeita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-026,"A grade na descida do estacionamento tá uma porcaria, mexe quando alguém encosta. Tem bastante gente saindo a pé por ali.",0,DES90-C016,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-072,O sujeito do caixa veio atrás de mim até o bicicletário e ficou por ali depois que prendi a bike. Uma moça esperou no portão comigo.,0,DES90-C062,perseguicao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-085,"Tinha uma pessoa encostada atrás do painel da parada acompanhando quem saía sozinho. Não vi abordagem, só fiquei desconfortável.",0,DES90-C075,alerta_suspeita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-078,Um homem chamou minha amiga de “fdm” na tela do celular e mostrou pros colegas na parada. Ela pediu pra gente ir embora.,0,DES90-C068,ofensa_citada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-065,Tava andando com a bicicleta pela mão e percebi a mesma moto atrás de mim até quando fui pela contramão a pé. Parei na portaria.,0,DES90-C055,perseguicao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-030,"O corrimão tá uma merda nessa rampa. A ponta soltou do concreto, foi bem na hora que eu fui me apoiar.",0,DES90-C020,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-028,O caminhão deixou o espelho do cruzamento virado pro muro. Quem vem de bicicleta não aparece pra quem sai da garagem.,0,DES90-C018,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-089,"No quiosque me deram um copo que eu não tinha pedido, já aberto. Devolvi e fiquei com a minha garrafa.",0,DES90-C079,alerta_suspeita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-098,A vendedora disse “meu ovo ainda tá no fogo” quando perguntei quanto faltava. Esperei no quiosque porque o ponto do outro lado ficou sem luz.,0,DES90-C088,contexto_ambiguo,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-005,"Um rapaz na fila da balsa disse “ô gostosa, mostra mais” pra mulher na minha frente. Ela foi esperar longe dele.",0,DES90-C003,sexualizacao_direcionada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-055,Tava prendendo meu cabelo no bicicletário e o cara encostou no meu pescoço sem pedir. A moça da manutenção me viu recuar.,0,DES90-C045,assedio_relatado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-076,A balconista ouviu o cliente chamar a entregadora de “otária” na frente do caixa. Ela pediu que ele esperasse do lado de fora.,0,DES90-C066,ofensa_citada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-012,"d e s g r a ç a d a, cala a boca sua inútil",1,DES90-C006,grafia_alterada,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-070,O homem que pediu meu contato no parque veio atrás até o portão quando saí da pista de caminhada. Tentei ir junto de uma família.,0,DES90-C060,perseguicao,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-087,Aviso pra quem atravessa pela rua da banca de revista à noite. Tava sem movimento nenhum quando passei na volta.,0,DES90-C077,alerta_suspeita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-014,"Parem com essa bichice no deque, vocês dão nojo.",1,DES90-C007,ofensa_discriminatoria,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-018,"Você aí da porta do depósito é um verme. Some daqui, seu lixo.",1,DES90-C009,ataque_direcionado,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-029,A escadaria que sai no posto tem um degrau bem mais curto que os outros. Hoje uma senhora tropeçou e eu fui junto até a calçada.,0,DES90-C019,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-032,A boca de lobo afundou na frente do bicicletário e a roda da frente some se passar no canto. Marcaram com uma sacola amarrada.,0,DES90-C022,infraestrutura,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-036,"De noite o nome da linha não aparece no letreiro desse carro. Fiquei na dúvida e acenei, ele só parou depois do abrigo.",0,DES90-C026,transporte,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-095,O instrutor gritou “vou te pegar” pro aluno que escorregou no embarque da canoa. Segurou o colete dele até chegar mais gente.,0,DES90-C085,contexto_ambiguo,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-004,"Quando você sair sozinha desse ponto, a gente acerta as contas. Eu sei onde você desce.",1,DES90-C002,ameaca_implicita,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-015,Na rampa do terminal o sensor da luz falhou e quase caí. Um rapaz atrás de mim soltou um “c@cete!” quando tropeçou ali também.,0,DES90-C008,interjeicao_em_relato,sintetico_gerado_por_ia_revisao_humana_pendente
+DES90-082,Um passageiro escreveu “v i a d a g e m” num papel e mostrou pra duas pessoas sentadas no fundo. Elas pediram pra trocar de lugar.,0,DES90-C072,ofensa_citada,sintetico_gerado_por_ia_revisao_humana_pendente

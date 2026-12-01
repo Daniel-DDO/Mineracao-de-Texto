@@ -1,0 +1,3 @@
+conjunto,erro,id,erro_completude,passos,convergiu
+focal_v4,falso_positivo,V4-PAR-TF-014-0,0.0008548498153686523,256,True
+focal_v4,falso_negativo,V4-PAR-TF-008-1,0.002341747283935547,2048,False

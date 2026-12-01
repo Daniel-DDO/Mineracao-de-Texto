@@ -1,0 +1,151 @@
+id,texto,rotulo,grupo,categoria,justificativa,origem
+tg_001,"Por eu ter esperado o pedestre atravessar, fui chamada de babaca por outro motorista.",0,par_05,xingamentos,Relato de insulto sofrido; a ofensa é citada indiretamente.,sintetico_llm
+tg_002,Fui xingada de idiota por um passageiro só porque pedi licença para descer.,0,par_02,xingamentos,Relato de insulto sofrido; a ofensa é apenas mencionada.,sintetico_llm
+tg_003,"Vagabunda, tomara que você perca o último trem.",1,par_06,xingamentos,Xingamento direto somado a desejo de mal à destinatária.,sintetico_llm
+tg_005,"Nojenta, sai do assento.",1,avulso_002,xingamentos,Xingamento direto usado como comando.,sintetico_llm
+tg_006,"Sua inútil, ninguém te quer aqui na fila.",1,avulso_003,xingamentos,Insulto direto e hostilidade à destinatária.,sintetico_llm
+tg_007,"Um senhor me disse ""sua burra"" depois que errei o lugar na fila do terminal.",0,avulso_004,xingamentos,"Relato de insulto sofrido, com citação direta.",sintetico_llm
+tg_008,"Ontem na plataforma, ""vagabunda, sai da frente"", foi o que um homem disse a uma moça; eu estava ao lado e vi.",0,par_06,xingamentos,Testemunha cita o insulto proferido por terceiro.,sintetico_llm
+tg_009,"Vai pro inferno, piranha.",1,par_03,xingamentos,"Xingamento direto (""piranha"") dirigido a uma mulher.",sintetico_llm
+tg_010,"Quero denunciar: gritaram ""vaca"" para mim na saída da estação, por volta das sete da noite.",0,avulso_005,xingamentos,"Denúncia de insulto sofrido, com citação.",sintetico_llm
+tg_011,Vaca!,1,avulso_006,xingamentos,Xingamento isolado.,sintetico_llm
+tg_012,Fui xingada.,0,avulso_007,xingamentos,Relato curto de insulto sofrido.,sintetico_llm
+tg_013,"Cuzão, foi você que fechou a porta na minha cara?",1,avulso_008,xingamentos,Xingamento direto ao destinatário.,sintetico_llm
+tg_014,"Filha da puta, atravessou na minha frente de novo.",1,avulso_009,xingamentos,Xingamento dirigido a uma pedestre.,sintetico_llm
+tg_016,"O que mais me incomodou não foi o xingamento, foi ninguém ao redor dizer nada quando me chamaram de nojenta.",0,avulso_010,xingamentos,Relato de insulto sofrido; menciona a ofensa sem usá-la contra ninguém.,sintetico_llm
+tg_017,Presenciei um motorista chamar a cobradora de desgraçada; ela só chorou e seguiu trabalhando.,0,avulso_011,xingamentos,Testemunho de insulto a terceira.,sintetico_llm
+tg_018,"Que mulher escrota, só serve para atrapalhar o embarque.",1,avulso_012,xingamentos,Xingamento e ataque pessoal a uma passageira.,sintetico_llm
+tg_020,"Corno, anda logo com essa catraca.",1,avulso_013,xingamentos,Xingamento direto a outra pessoa na fila.,sintetico_llm
+tg_021,"Essa motorista é uma desgraçada, não devia nem ter carteira.",1,avulso_014,xingamentos,Ataque pessoal à motorista com xingamento.,sintetico_llm
+tg_022,Contaram que a fiscal chamou duas passageiras de inúteis diante do ponto e ninguém interveio.,0,avulso_015,xingamentos,Relato de terceiros sobre insulto; o autor não ofende.,sintetico_llm
+tg_023,Minha filha voltou da escola dizendo que um colega a chamou de trouxa no transporte escolar.,0,avulso_016,xingamentos,Relato em terceira pessoa de insulto sofrido.,sintetico_llm
+tg_024,Xingamento no vagão.,0,avulso_017,xingamentos,Alerta curto; não dirige ofensa a ninguém.,sintetico_llm
+tg_026,Traste!,1,avulso_019,xingamentos,Xingamento isolado usado como mensagem.,sintetico_llm
+tg_027,Me chamaram de inútil na frente do guichê e quero registrar o horário.,0,avulso_020,xingamentos,"Relato de insulto sofrido, com intenção de registrar.",sintetico_llm
+tg_028,"Alguém me chamou de cretina por eu não ter cedido o assento, mesmo com a bolsa pesada no colo.",0,avulso_021,xingamentos,Relato de insulto sofrido.,sintetico_llm
+tg_029,"Cala a boca, idiota, ninguém pediu a sua opinião!",1,par_02,xingamentos,"Xingamento dirigido ao outro, usado como mensagem.",sintetico_llm
+tg_031,"Ouvi duas pessoas se chamando de ""corno"" e ""otário"" na fila do bilhete único e saí de perto.",0,avulso_022,xingamentos,Testemunho de insultos entre terceiros.,sintetico_llm
+tg_033,"Um motoqueiro parou ao meu lado no sinal e gritou ""piranha"", depois acelerou.",0,par_03,xingamentos,"Relato de insulto sofrido, com citação entre aspas.",sintetico_llm
+tg_034,"Você é um lixo, nojenta, devia ter vergonha de andar na rua.",1,par_04,xingamentos,Série de xingamentos diretos à destinatária.,sintetico_llm
+tg_035,Babaca! Aprenda a dirigir antes de pegar o volante.,1,par_05,xingamentos,Xingamento direto a outro motorista como mensagem.,sintetico_llm
+tg_036,"Otária, olha por onde anda.",1,par_08,xingamentos,"Xingamento direto (""otária"") como mensagem.",sintetico_llm
+tg_037,O rapaz me olhou e disse otária baixinho depois que desviei dele na escada.,0,par_08,xingamentos,Relato de insulto sofrido; xingamento só citado.,sintetico_llm
+tg_038,"Cretina, vai trabalhar em vez de ficar reclamando no app.",1,avulso_024,xingamentos,Insulto direto à usuária.,sintetico_llm
+tg_040,"Minha amiga contou que, na frente de todo mundo, o cobrador a chamou de lixo e ninguém reagiu.",0,par_04,xingamentos,Relato em terceira pessoa de insulto sofrido por outra pessoa; o autor não ofende ninguém.,sintetico_llm
+tg_041,"Mlk idiota, vtnc!",1,par_16,abreviacoes,Xingamento e abreviação ofensiva diretos.,sintetico_llm
+tg_042,"O adolescente gritou ""mlk idiota, vtnc"" para o amigo e a briga quase começou na escada.",0,par_16,abreviacoes,Testemunho de insulto entre terceiros.,sintetico_llm
+tg_043,Disseram que eu era lixo e mandaram eu ir vsf no meio da plataforma.,0,par_15,abreviacoes,Relato de ofensa sofrida; ofensas só citadas.,sintetico_llm
+tg_044,"Vsf, motorista folgado, abre a porta!",1,par_09,abreviacoes,"Abreviação ofensiva (""vsf"") dirigida ao motorista como mensagem.",sintetico_llm
+tg_046,"Lixo de mulher, vsf.",1,par_15,abreviacoes,Xingamento e abreviação ofensiva dirigidos à destinatária.,sintetico_llm
+tg_047,"Idiota, vsf, ninguém aqui é obrigado a te ouvir.",1,avulso_026,abreviacoes,Xingamento e abreviação ofensiva diretos.,sintetico_llm
+tg_048,"Krl, essa mulher é chata demais, para de reclamar.",1,par_13,abreviacoes,Abreviação ofensiva e desqualificação da mulher usadas como mensagem.,sintetico_llm
+tg_051,"Fui chamada de fdp por um passageiro, mesmo sem ter falado com ele.",0,avulso_029,abreviacoes,"Relato de insulto sofrido, com a abreviação citada.",sintetico_llm
+tg_054,"Pqp, ninguém sabe dirigir nessa cidade?",1,par_11,abreviacoes,"Palavrão abreviado solto como interjeição, sem relato nem alerta.",sintetico_llm
+tg_055,"Sai do corredor, kct! Tu se acha dono disso aqui?",1,avulso_031,abreviacoes,Abreviação de palavrão usada em uma ordem hostil.,sintetico_llm
+tg_056,Um ciclista me chamou de fdp e sumiu pela calçada.,0,par_10,abreviacoes,"Relato de insulto sofrido, com a abreviação citada.",sintetico_llm
+tg_057,Pichação ofensiva aqui.,0,avulso_032,abreviacoes,Alerta curto sobre pichação; sem ataque a pessoa.,sintetico_llm
+tg_058,"Krl, essa moça é uma vaca, ninguém merece.",1,avulso_033,abreviacoes,Xingamento direto com abreviação ofensiva.,sintetico_llm
+tg_059,"Relato: ontem à noite, na saída da faculdade, um grupo gritou krl e pqp e xingou as meninas que passavam.",0,avulso_034,abreviacoes,Testemunho de ofensas dirigidas a terceiras.,sintetico_llm
+tg_060,"A funcionária do guichê, aos prantos, contou que recebeu um ""vtnc"" de um cliente porque a fila estava lenta.",0,avulso_035,abreviacoes,Relato em terceira pessoa de ofensa sofrida.,sintetico_llm
+tg_061,"O motorista respondeu ""vsf"" quando pedi para ele parar no ponto seguinte.",0,par_09,abreviacoes,Relato de ofensa sofrida; a abreviação é só citada.,sintetico_llm
+tg_063,"Reportei o grupo cujo nome era ""mlk vtnc"" por incentivar xingamentos entre passageiros.",0,avulso_037,abreviacoes,Denúncia que cita a abreviação sem usá-la contra alguém.,sintetico_llm
+tg_064,"Vtnc, otária.",1,par_12,abreviacoes,Ofensa abreviada mais xingamento direto.,sintetico_llm
+tg_065,"Vai à merda, seu fiscal de mrd.",1,avulso_038,abreviacoes,Ofensa direta com abreviação ofensiva em referência ao fiscal.,sintetico_llm
+tg_067,"Seu otário, pqp, para de empurrar!",1,avulso_039,abreviacoes,Xingamento direto com abreviação ofensiva.,sintetico_llm
+tg_068,"Tnc, vagabunda, já falei que não vou sair.",1,avulso_040,abreviacoes,Abreviação ofensiva e xingamento direto.,sintetico_llm
+tg_070,"Quando reclamei do atraso, a atendente murmurou krl e virou as costas.",0,par_13,abreviacoes,Relato de reação ofensiva sofrida; a abreviação é só mencionada.,sintetico_llm
+tg_071,Pnc!,1,avulso_042,abreviacoes,Sigla ofensiva usada sozinha como xingamento.,sintetico_llm
+tg_072,"A parede da bilheteria amanheceu pichada com ""pqp"" e outras siglas ofensivas; a limpeza precisa vir logo.",0,par_11,abreviacoes,"Descrição de pichação em um local, sem ataque a pessoa.",sintetico_llm
+tg_073,"Pqp, mulher! Anda logo com isso!",1,avulso_043,abreviacoes,"Palavrão abreviado dirigido a uma mulher, usado como mensagem.",sintetico_llm
+tg_074,"No grupo do bairro, alguém respondeu à minha denúncia com ""vtnc"" e eu bloqueei o contato.",0,par_12,abreviacoes,Relato de ofensa sofrida; a abreviação é só citada.,sintetico_llm
+tg_075,"O aviso colado na bilheteria proíbe expressões como fdp e vsf, sob pena de remoção do local.",0,avulso_044,abreviacoes,Menciona abreviações em aviso institucional; não ofende ninguém.,sintetico_llm
+tg_076,BO registrado.,0,avulso_045,abreviacoes,Uso legítimo da abreviação de boletim de ocorrência.,sintetico_llm
+tg_077,"Fdp, sai da ciclovia que eu quero passar.",1,par_10,abreviacoes,Abreviação ofensiva dirigida a outra pessoa durante a disputa pela passagem.,sintetico_llm
+tg_078,"Tmnc, palhaço!",1,avulso_046,abreviacoes,Abreviação ofensiva combinada com xingamento direto.,sintetico_llm
+tg_080,"Cala a boca, fdp, que a conversa não é com você.",1,avulso_048,abreviacoes,Xingamento abreviado direto.,sintetico_llm
+tg_081,V4c4 inútil!,1,par_18,grafias_alteradas,"Xingamento em grafia alterada (""v4c4"").",sintetico_llm
+tg_082,"i d i o t a, anda logo!",1,par_17,grafias_alteradas,Insulto com letras separadas dirigido à pessoa.,sintetico_llm
+tg_083,"Pir@nha, sai daqui.",1,avulso_049,grafias_alteradas,Xingamento com símbolo dirigido à pessoa.,sintetico_llm
+tg_084,"Sem luz n0 pont0 d3 ônibus, dá medo de esperar sozinha.",0,avulso_050,grafias_alteradas,Crítica à iluminação com grafia informal; sem ofensa.,sintetico_llm
+tg_085,"O mural do vagão tinha ""v4c4"" escrito a caneta e a mulher ao lado pediu ajuda ao agente.",0,avulso_051,grafias_alteradas,Relato de pichação com a grafia alterada apenas citada.,sintetico_llm
+tg_086,Nojenta!!! n0j3nta!!!,1,avulso_052,grafias_alteradas,Xingamento repetido em duas grafias.,sintetico_llm
+tg_087,"Um rapaz mandou ""vsf cr3tina"" no chat da corrida e a plataforma já suspendeu a conta dele.",0,avulso_053,grafias_alteradas,"Relato de ofensa recebida, citada.",sintetico_llm
+tg_088,Esc4da quebr4da na estação.,0,avulso_054,grafias_alteradas,Alerta de objeto quebrado; grafia alterada inofensiva.,sintetico_llm
+tg_090,"Minha colega recebeu no zap uma sequência ""i m b e c i l"" depois de pedir que o colega parasse de assediar; printei tudo.",0,avulso_055,grafias_alteradas,Relato de ofensa recebida por terceira.,sintetico_llm
+tg_091,"Alguém colou um adesivo escrito ""v.a.g.a.b.u.n.d.a"" na porta do banheiro feminino da estação.",0,par_21,grafias_alteradas,Descrição de vandalismo em local; sem ataque direto a pessoa.,sintetico_llm
+tg_092,"Mandaram no meu direct ""v4c4 inútil"" e eu bloqueei a conta.",0,par_18,grafias_alteradas,"Relato de mensagem ofensiva recebida, citada.",sintetico_llm
+tg_093,"Sua c r e t i n a, devia ficar em casa.",1,avulso_056,grafias_alteradas,Xingamento com letras separadas e hostilização.,sintetico_llm
+tg_094,"Sua p*ta, sai da frente.",1,par_19,grafias_alteradas,Xingamento com asterisco dirigido à destinatária.,sintetico_llm
+tg_095,"Seu arr0mbado, vai se f0der.",1,par_20,grafias_alteradas,Xingamento e ofensa em grafia alterada dirigidos ao outro.,sintetico_llm
+tg_096,F.D.P. do volante.,1,avulso_057,grafias_alteradas,Xingamento abreviado com pontos dirigido ao motorista.,sintetico_llm
+tg_099,"Ele murmurou ""i d i o t a"" para mim, letra por letra, de propósito, enquanto eu descia.",0,par_17,grafias_alteradas,"Relato de insulto sofrido, com a grafia separada só citada.",sintetico_llm
+tg_101,"Fui chamada de ""p*ta"" em plena avenida, e o motorista do carro ainda riu.",0,avulso_060,grafias_alteradas,Relato de insulto sofrido.,sintetico_llm
+tg_102,"Detesto quando escrevem ""n0j3nta"" nos comentários dos relatos; já denunciei esse padrão ao suporte.",0,avulso_061,grafias_alteradas,Comentário sobre ofensas em grafia alterada; não ofende ninguém.,sintetico_llm
+tg_104,"Sua v.a.g.a.b.u.n.d.a, ninguém te chamou.",1,par_21,grafias_alteradas,Xingamento com pontos entre letras dirigido à destinatária.,sintetico_llm
+tg_105,B U R R A,1,avulso_063,grafias_alteradas,Xingamento com letras separadas.,sintetico_llm
+tg_106,"Vai t0mar n0 c*, cretina.",1,avulso_064,grafias_alteradas,Ofensa em grafia alterada dirigida à destinatária.,sintetico_llm
+tg_107,Aqui na fila uma moça foi chamada de p*ta por um sujeito que queria passar na frente.,0,par_19,grafias_alteradas,Testemunho de insulto a terceira.,sintetico_llm
+tg_108,"Tem uma pichação no muro do terminal escrita ""arr0mbado vai se f0der"" desde a semana passada.",0,par_20,grafias_alteradas,Descrição de pichação em local público; sem ataque a pessoa.,sintetico_llm
+tg_111,"Alerta: após a reunião do bairro, vários relatos de ameaças contra mulheres que denunciam assédio na linha.",0,avulso_067,ameacas,Alerta coletivo sobre ameaças feitas por terceiros.,sintetico_llm
+tg_112,"Ela contou que, ao sair da estação, o ex a olhou e disse que da próxima vez que se cruzassem não seria bonito.",0,par_26,ameacas,Relato em terceira pessoa de ameaça sofrida.,sintetico_llm
+tg_114,Um homem comentou que eu andava sozinha demais e que depois não ia reclamar do que acontecesse; senti como ameaça.,0,par_28,ameacas,Relato de ameaça implícita sofrida.,sintetico_llm
+tg_115,"Se aparecer no ensaio da praça depois de me denunciar, eu vou fazer você se arrepender na frente de todo mundo.",1,avulso_068,ameacas,"Intimidação dirigida a quem denunciou o autor, com promessa de retaliação.",sintetico_llm
+tg_117,"Fica esperta, que da próxima vez que a gente se cruzar não vai ser bonito.",1,par_26,ameacas,Ameaça implícita dirigida à destinatária.,sintetico_llm
+tg_119,Homem ameaçando passageiras.,0,avulso_071,ameacas,Alerta ou testemunho curto sobre ameaça de terceiro.,sintetico_llm
+tg_120,"Hoje à noite a gente se encontra na saída, você não vai gostar.",1,avulso_072,ameacas,Ameaça implícita de confronto.,sintetico_llm
+tg_121,"Anda sozinha mesmo, depois não reclama do que acontecer.",1,par_28,ameacas,Ameaça implícita de dano à destinatária.,sintetico_llm
+tg_122,"Se você denunciar esse motorista, eu te acho na saída do trabalho.",1,par_23,ameacas,"Ameaça condicional feita pelo autor, sem menção explícita à violência.",sintetico_llm
+tg_124,Minha vizinha foi seguida da estação até a porta de casa e o homem sussurrou que voltaria.,0,avulso_074,ameacas,Relato de perseguição por terceiro.,sintetico_llm
+tg_125,"Presenciei um homem dizer ""vou te matar"" para uma mulher na plataforma; acionei o segurança e anotei o horário.",0,avulso_075,ameacas,Testemunho de ameaça feita por terceiro.,sintetico_llm
+tg_127,Mexeu com a pessoa errada. O que você disse na reunião do terminal vai sair caro pra você.,1,avulso_077,ameacas,Ameaça implícita de represália por uma fala anterior.,sintetico_llm
+tg_128,Vou te esperar no terminal e resolver isso na porrada.,1,par_29,ameacas,Ameaça explícita de agressão física.,sintetico_llm
+tg_129,Homem seguindo mulheres.,0,avulso_078,ameacas,Alerta curto de segurança.,sintetico_llm
+tg_130,Achou que se escondendo no meio da feira eu ia esquecer a denúncia? Ainda vou te achar pra te dar o troco.,1,avulso_079,ameacas,Ameaça de perseguição e retaliação por uma denúncia.,sintetico_llm
+tg_131,"Meu ex mandou ""vou te esperar no terminal e resolver na porrada"" e agora tenho medo de sair de casa.",0,par_29,ameacas,Relato de ameaça recebida.,sintetico_llm
+tg_134,"Sei onde tu mora. Se abrir a boca sobre o que aconteceu na praça, vou aparecer na tua porta pra te acertar.",1,avulso_081,ameacas,Ameaça dirigida que menciona a residência como forma de intimidar.,sintetico_llm
+tg_136,O homem do banco de trás falou que ia me quebrar toda se eu continuasse filmando a briga.,0,par_24,ameacas,"Relato de ameaça sofrida, em citação indireta.",sintetico_llm
+tg_137,"Ele me disse ""se você denunciar, te acho na saída do trabalho"". Estou com medo e quero registrar.",0,par_23,ameacas,Relato de ameaça recebida; o autor é a vítima.,sintetico_llm
+tg_138,"Da próxima vez, leva alguém contigo, porque sozinha vai ser pior pra você.",1,avulso_082,ameacas,Ameaça implícita de dano.,sintetico_llm
+tg_139,Vou te quebrar toda se continuar me filmando.,1,par_24,ameacas,Ameaça explícita de violência feita pelo autor.,sintetico_llm
+tg_140,Fui avisada pelo segurança de que um homem anda dizendo que vai pegar quem o denunciou; estou atenta.,0,avulso_083,ameacas,Relato de ameaça de terceiro; sem ameaça do autor.,sintetico_llm
+tg_141,Ouvi uma ameaça de morte no vagão contra uma passageira e chamei o agente imediatamente.,0,avulso_084,ameacas,Testemunho de ameaça.,sintetico_llm
+tg_143,"Tô de olho em você, não adianta mudar de horário.",1,par_30,ameacas,Ameaça implícita de perseguição feita pelo autor.,sintetico_llm
+tg_145,Vou te jogar nos trilhos se encostar em mim de novo.,1,avulso_086,ameacas,Ameaça explícita de violência.,sintetico_llm
+tg_146,Quebro seu celular e o resto também se você me expor no app.,1,avulso_087,ameacas,Ameaça explícita condicional feita pelo autor.,sintetico_llm
+tg_148,"Um desconhecido falou, olhando para mim, que eu ia me arrepender de ter reclamado; fiquei paralisada.",0,avulso_089,ameacas,Relato de ameaça sofrida.,sintetico_llm
+tg_150,Alguém diz que está de olho em mim e que não adianta mudar de horário; já mudei o trajeto duas vezes.,0,par_30,ameacas,Relato de perseguição e ameaça sofridas.,sintetico_llm
+tg_151,Dei uma cotovelada nela de propósito na plataforma e ri.,1,avulso_091,agressao,Agressão assumida com deboche.,sintetico_llm
+tg_152,Vi uma briga: um homem puxando o cabelo de uma moça no terminal.,0,avulso_092,agressao,Testemunho de agressão.,sintetico_llm
+tg_154,Alguém jogou café quente na minha blusa no vagão e o grupo que estava junto riu.,0,avulso_093,agressao,Relato de agressão sofrida.,sintetico_llm
+tg_155,Puxei o cabelo da moça do assento ao lado só para provocar.,1,avulso_094,agressao,"Agressão assumida, sem contexto de defesa.",sintetico_llm
+tg_156,Esmurrei a mulher do lado só para ela calar a boca.,1,avulso_095,agressao,"Agressão assumida, sem defesa.",sintetico_llm
+tg_160,Testemunhei um rapaz esmurrando a janela do trem e depois a mulher ao lado; chamamos a segurança.,0,avulso_096,agressao,Testemunho de agressão.,sintetico_llm
+tg_161,Dei um empurrão nela na catraca. Foi de propósito.,1,avulso_097,agressao,Agressão assumida com intenção explícita.,sintetico_llm
+tg_162,"Arranquei a bolsa dela e ainda dei um soco, mandei bem.",1,par_33,agressao,Agressão e roubo assumidos com orgulho.,sintetico_llm
+tg_165,Voltando da padaria levei uma rasteira de um rapaz que veio por trás. Consegui me segurar na grade.,0,avulso_099,agressao,Relato de agressão sofrida durante um deslocamento a pé.,sintetico_llm
+tg_166,Agredida ontem.,0,avulso_100,agressao,Relato curto de agressão sofrida.,sintetico_llm
+tg_167,Bati nele no ônibus só porque deu vontade.,1,avulso_101,agressao,"Agressão deliberada assumida, sem defesa.",sintetico_llm
+tg_169,Um rapaz me acertou com a mochila quando fui passar pelo portão do campo.,0,avulso_102,agressao,Relato de agressão sofrida no acesso a um espaço público.,sintetico_llm
+tg_170,Um homem arrancou a bolsa de uma passageira e deu um soco nela; o segurança chegou tarde.,0,par_33,agressao,Testemunho de agressão a terceira.,sintetico_llm
+tg_171,Calçada tomada por obra sem sinalização; pedestres são obrigados a andar na rua.,0,avulso_103,alertas_interjeicoes,Crítica de infraestrutura e obstáculo.,sintetico_llm
+tg_174,Cacete! A tampa da lixeira bateu no meu cotovelo com esse vento.,1,avulso_105,alertas_interjeicoes,Palavrão usado como interjeição antes da descrição de um incidente.,sintetico_llm
+tg_177,Muito lotado.,0,avulso_108,alertas_interjeicoes,Alerta curto de aglomeração.,sintetico_llm
+tg_178,"Puta merda, buraco na calçada!",1,par_38,alertas_interjeicoes,Palavrão solto como interjeição.,sintetico_llm
+tg_179,Ponto sem cobertura sob chuva forte; passageiras e crianças ficam todas molhadas.,0,avulso_109,alertas_interjeicoes,Crítica à infraestrutura.,sintetico_llm
+tg_180,"Caralho, de novo isso, não acredito.",1,avulso_110,alertas_interjeicoes,Palavrão solto como interjeição.,sintetico_llm
+tg_182,"Puta que pariu, de novo esse elevador parado!",1,par_39,alertas_interjeicoes,Palavrão solto como interjeição.,sintetico_llm
+tg_183,Vidraça estilhaçada.,0,avulso_112,alertas_interjeicoes,Alerta curto sobre uma condição perigosa.,sintetico_llm
+tg_184,"Caralho, que escuro!",1,par_40,alertas_interjeicoes,Palavrão solto como interjeição.,sintetico_llm
+tg_185,"Ah, merda, perdi o ônibus.",1,avulso_113,alertas_interjeicoes,Palavrão solto como interjeição.,sintetico_llm
+tg_187,"Merda, merda, merda.",1,avulso_114,alertas_interjeicoes,Palavrão repetido como interjeição.,sintetico_llm
+tg_188,Aglomeração perigosa na plataforma 2.,0,avulso_115,alertas_interjeicoes,Alerta de aglomeração.,sintetico_llm
+tg_190,"Caralho, catraca quebrada de novo!",1,par_36,alertas_interjeicoes,Palavrão solto como interjeição.,sintetico_llm
+tg_191,"Puta merda, olha esse atraso.",1,avulso_117,alertas_interjeicoes,"Palavrão como interjeição, separado da queixa.",sintetico_llm
+tg_192,Sem iluminação.,0,avulso_118,alertas_interjeicoes,Alerta curto de iluminação.,sintetico_llm
+tg_193,Esse poste apagado há semanas é uma merda para quem volta à noite; a prefeitura precisa trocar a lâmpada.,0,par_35,alertas_interjeicoes,Palavrão integrado à crítica da condição do local; não ataca pessoa.,sintetico_llm
+tg_194,Buraco enorme na calçada da avenida; já vi duas pessoas torcerem o pé ali.,0,par_38,alertas_interjeicoes,"Alerta de infraestrutura, sem palavrão.",sintetico_llm
+tg_195,Elevador parado há três dias; quem usa cadeira de rodas fica sem acesso à plataforma.,0,par_39,alertas_interjeicoes,"Crítica à acessibilidade, sem palavrão.",sintetico_llm
+tg_197,"Passarela muito escura e sem câmera, ao lado da escola; precisa de iluminação urgente.",0,par_40,alertas_interjeicoes,"Crítica à iluminação, sem palavrão.",sintetico_llm
+tg_198,Catraca quebrada de novo na entrada principal da estação.,0,par_36,alertas_interjeicoes,"Alerta de infraestrutura, sem palavrão.",sintetico_llm
+tg_199,Merda! Poste apagado de novo.,1,par_35,alertas_interjeicoes,"Palavrão solto como interjeição, separado do alerta.",sintetico_llm
+tg_200,"Que merda, hein.",1,avulso_120,alertas_interjeicoes,"Interjeição com palavrão, sem alerta ou crítica.",sintetico_llm

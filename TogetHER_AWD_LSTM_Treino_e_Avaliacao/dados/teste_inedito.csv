@@ -1,0 +1,121 @@
+id,texto,rotulo,grupo,categoria,faixa,palavras,origem
+RNN06-TESTE-001-0,Tomada faiscando no túnel,0,RNN06-TESTE-001,infraestrutura,curto,4,sintetico_etapa06
+RNN06-TESTE-001-1,"lixo imundo, vai embora",1,RNN06-TESTE-001,infraestrutura,curto,4,sintetico_etapa06
+RNN06-TESTE-002-0,"Piso trincado, cuidado aí",0,RNN06-TESTE-002,infraestrutura,curto,4,sintetico_etapa06
+RNN06-TESTE-002-1,"Cala essa boca, imbecil",1,RNN06-TESTE-002,infraestrutura,curto,4,sintetico_etapa06
+RNN06-TESTE-003-0,tem vidro na trilha,0,RNN06-TESTE-003,infraestrutura,curto,4,sintetico_etapa06
+RNN06-TESTE-003-1,some daí ô asno,1,RNN06-TESTE-003,infraestrutura,curto,4,sintetico_etapa06
+RNN06-TESTE-004-0,grade solta perto da rampa,0,RNN06-TESTE-004,infraestrutura,curto,5,sintetico_etapa06
+RNN06-TESTE-004-1,Você só serve pra estorvar,1,RNN06-TESTE-004,infraestrutura,curto,5,sintetico_etapa06
+RNN06-TESTE-005-0,Sinal verde pros dois lados,0,RNN06-TESTE-005,infraestrutura,curto,5,sintetico_etapa06
+RNN06-TESTE-005-1,Enfia essa opinião no rabo,1,RNN06-TESTE-005,infraestrutura,curto,5,sintetico_etapa06
+RNN06-TESTE-006-0,Motorista ignorou o pedido,0,RNN06-TESTE-006,transporte,curto,4,sintetico_etapa06
+RNN06-TESTE-006-1,"Motorista, tu é um traste",1,RNN06-TESTE-006,transporte,curto,5,sintetico_etapa06
+RNN06-TESTE-007-0,catraca fechou no embarque,0,RNN06-TESTE-007,transporte,curto,4,sintetico_etapa06
+RNN06-TESTE-007-1,"ninguém gosta de ti, verme",1,RNN06-TESTE-007,transporte,curto,5,sintetico_etapa06
+RNN06-TESTE-008-0,Passarela vibrando com ônibus,0,RNN06-TESTE-008,transporte,curto,4,sintetico_etapa06
+RNN06-TESTE-008-1,"Ô peste, fica quieto",1,RNN06-TESTE-008,transporte,curto,4,sintetico_etapa06
+RNN06-TESTE-009-0,Tô ouvindo passos atrás,0,RNN06-TESTE-009,alerta,curto,4,sintetico_etapa06
+RNN06-TESTE-009-1,Tomara que te humilhem,1,RNN06-TESTE-009,alerta,curto,4,sintetico_etapa06
+RNN06-TESTE-010-0,me seguiram até aqui,0,RNN06-TESTE-010,alerta,curto,4,sintetico_etapa06
+RNN06-TESTE-010-1,tu é um merdinha,1,RNN06-TESTE-010,alerta,curto,4,sintetico_etapa06
+RNN06-TESTE-011-0,"Choveu pedra, tá perigoso",0,RNN06-TESTE-011,alerta,curto,4,sintetico_etapa06
+RNN06-TESTE-011-1,"Te enxerga, sua anta",1,RNN06-TESTE-011,alerta,curto,4,sintetico_etapa06
+RNN06-TESTE-012-0,Uma mulher pediu ajuda,0,RNN06-TESTE-012,alerta,curto,4,sintetico_etapa06
+RNN06-TESTE-012-1,Uma inútil dessas merece desprezo,1,RNN06-TESTE-012,alerta,curto,5,sintetico_etapa06
+RNN06-TESTE-013-0,Me agarraram pelo braço,0,RNN06-TESTE-013,violencia,curto,4,sintetico_etapa06
+RNN06-TESTE-013-1,"Se encolhe aí, covarde",1,RNN06-TESTE-013,violencia,curto,4,sintetico_etapa06
+RNN06-TESTE-014-0,Quebraram duas janelas aqui,0,RNN06-TESTE-014,violencia,curto,4,sintetico_etapa06
+RNN06-TESTE-014-1,"Quero te ver chorando, inútil",1,RNN06-TESTE-014,violencia,curto,5,sintetico_etapa06
+RNN06-TESTE-015-0,Me gritaram “lesada” agora,0,RNN06-TESTE-015,ofensa_citada,curto,4,sintetico_etapa06
+RNN06-TESTE-015-1,"Lesada, perde meu tempo não",1,RNN06-TESTE-015,ofensa_citada,curto,5,sintetico_etapa06
+RNN06-TESTE-016-0,Chamaram ela de gentalha,0,RNN06-TESTE-016,ofensa_citada,curto,4,sintetico_etapa06
+RNN06-TESTE-016-1,Gentalha é a tua família,1,RNN06-TESTE-016,ofensa_citada,curto,5,sintetico_etapa06
+RNN06-TESTE-017-0,Gritaram “porca” na balsa,0,RNN06-TESTE-017,ofensa_citada,curto,4,sintetico_etapa06
+RNN06-TESTE-017-1,"Porca, limpa essa boca",1,RNN06-TESTE-017,ofensa_citada,curto,4,sintetico_etapa06
+RNN06-TESTE-018-0,me falaram “vai se ferrar”,0,RNN06-TESTE-018,ofensa_citada,curto,5,sintetico_etapa06
+RNN06-TESTE-018-1,"vai se ferrar, sua peste",1,RNN06-TESTE-018,ofensa_citada,curto,5,sintetico_etapa06
+RNN06-TESTE-019-0,Disse “bab4ca” pra mim,0,RNN06-TESTE-019,ofensa_citada,curto,4,sintetico_etapa06
+RNN06-TESTE-019-1,"Bab4ca, some do meu lado",1,RNN06-TESTE-019,ofensa_citada,curto,5,sintetico_etapa06
+RNN06-TESTE-020-0,Absurdo esse portão travado,0,RNN06-TESTE-020,critica,curto,4,sintetico_etapa06
+RNN06-TESTE-020-1,Absurdo é ouvir tua voz,1,RNN06-TESTE-020,critica,curto,5,sintetico_etapa06
+RNN06-TESTE-021-0,"Na borracharia, o rapaz me chamou de inútil porque eu errei o endereço.",0,RNN06-TESTE-021,ofensa_citada,medio,13,sintetico_etapa06
+RNN06-TESTE-021-1,Na borracharia eu vou repetir que tu é inútil. Nem achar o endereço tu consegue.,1,RNN06-TESTE-021,ofensa_citada,medio,15,sintetico_etapa06
+RNN06-TESTE-022-0,O atendente disse “porca” baixinho quando mostrei que meu lanche caiu no chão.,0,RNN06-TESTE-022,ofensa_citada,medio,13,sintetico_etapa06
+RNN06-TESTE-022-1,"Porca, teu lanche caiu porque tu é uma desastrada. Não vem falar comigo.",1,RNN06-TESTE-022,ofensa_citada,medio,13,sintetico_etapa06
+RNN06-TESTE-023-0,Riram do meu sotaque no quiosque e uma pessoa gritou que eu era lesada.,0,RNN06-TESTE-023,ofensa_citada,medio,14,sintetico_etapa06
+RNN06-TESTE-023-1,"No quiosque vou rir do teu sotaque outra vez. Ô lesada, aprende a falar.",1,RNN06-TESTE-023,ofensa_citada,medio,14,sintetico_etapa06
+RNN06-TESTE-024-0,Pedi para tirar a bicicleta da frente e a mulher me mandou pro inferno.,0,RNN06-TESTE-024,ofensa_citada,medio,14,sintetico_etapa06
+RNN06-TESTE-024-1,"Vai pro inferno com tua bicicleta, sua chata. Fica aí pregando pro poste.",1,RNN06-TESTE-024,ofensa_citada,medio,13,sintetico_etapa06
+RNN06-TESTE-025-0,Meu vizinho ouviu o porteiro chamar a entregadora de imprestável na hora da entrega.,0,RNN06-TESTE-025,ofensa_citada,medio,14,sintetico_etapa06
+RNN06-TESTE-025-1,"Entregadora imprestável, deixa a encomenda aí e some. Até pra isso tu atrapalha.",1,RNN06-TESTE-025,ofensa_citada,medio,13,sintetico_etapa06
+RNN06-TESTE-026-0,"A escada sem faixa de contraste engana demais, quase pisei onde não tinha degrau.",0,RNN06-TESTE-026,infraestrutura,medio,14,sintetico_etapa06
+RNN06-TESTE-026-1,Quem reclamou da faixa é um asno. Olha onde pisa e para de latir.,1,RNN06-TESTE-026,infraestrutura,medio,14,sintetico_etapa06
+RNN06-TESTE-027-0,O vidro da guarita tá rachado faz dias e hoje caiu mais um pedaço.,0,RNN06-TESTE-027,infraestrutura,medio,14,sintetico_etapa06
+RNN06-TESTE-027-1,"Ô inútil da guarita, até esse vidro é mais útil que tu. Vai sumir daí.",1,RNN06-TESTE-027,infraestrutura,medio,15,sintetico_etapa06
+RNN06-TESTE-028-0,Vi três pessoas escorregando na passarela. A água da cobertura desce bem onde a fila anda.,0,RNN06-TESTE-028,infraestrutura,medio,16,sintetico_etapa06
+RNN06-TESTE-028-1,"Incompetente, você fica parado nessa fila igual um poste. Vai escorregar pra ver se aprende.",1,RNN06-TESTE-028,infraestrutura,medio,15,sintetico_etapa06
+RNN06-TESTE-029-0,Nas duas últimas noites um cara esperou perto da saída e começou a andar atrás de mim.,0,RNN06-TESTE-029,alerta,medio,17,sintetico_etapa06
+RNN06-TESTE-029-1,"Nas duas últimas noites eu fui até tua saída e fiquei rindo. Continua tremendo, sua trouxa.",1,RNN06-TESTE-029,alerta,medio,16,sintetico_etapa06
+RNN06-TESTE-030-0,"Tinham duas pessoas tentando abrir carros estacionados em frente à lanchonete, avisei quem tava no caixa.",0,RNN06-TESTE-030,alerta,medio,16,sintetico_etapa06
+RNN06-TESTE-030-1,Avisei no caixa que tu é um lixo. Quando chegar na lanchonete vou falar na tua cara.,1,RNN06-TESTE-030,alerta,medio,17,sintetico_etapa06
+RNN06-TESTE-031-0,"A moça parecia desorientada na parada, então chamei o cobrador em vez de deixar ela sozinha.",0,RNN06-TESTE-031,alerta,medio,16,sintetico_etapa06
+RNN06-TESTE-031-1,"Essa lesada da parada só atrasa o embarque, cobrador. Deixa a chata pra trás logo.",1,RNN06-TESTE-031,alerta,medio,15,sintetico_etapa06
+RNN06-TESTE-032-0,A pessoa da frente prendeu a mochila na porta e o bonde andou antes de soltar.,0,RNN06-TESTE-032,transporte,medio,16,sintetico_etapa06
+RNN06-TESTE-032-1,"Sua desgraçada, tu prende a mochila na porta e ainda acha bonito? Pega teu troço e vaza.",1,RNN06-TESTE-032,transporte,medio,17,sintetico_etapa06
+RNN06-TESTE-033-0,"Poxa, o ônibus me deixou no ponto errado e a via de acesso estava fechada.",0,RNN06-TESTE-033,transporte,medio,15,sintetico_etapa06
+RNN06-TESTE-033-1,"Poxa, tu conseguiu errar o ponto de novo. É muito burra, vai pedir ajuda pra outro.",1,RNN06-TESTE-033,transporte,medio,16,sintetico_etapa06
+RNN06-TESTE-034-0,Passou um sujeito me encarando e disse que ia me pegar se voltasse pela viela amanhã.,0,RNN06-TESTE-034,ameaca_relatada,medio,16,sintetico_etapa06
+RNN06-TESTE-034-1,"Se tu voltar pela viela amanhã eu te pego, sua covarde. Pode ir chorando pra casa.",1,RNN06-TESTE-034,ameaca_relatada,medio,16,sintetico_etapa06
+RNN06-TESTE-035-0,Me puxaram pela blusa do lado de fora e só pararam quando saiu gente da padaria.,0,RNN06-TESTE-035,violencia,medio,16,sintetico_etapa06
+RNN06-TESTE-035-1,"Puxei tua blusa porque tu mereceu, sua desgraçada. Quero ver você reclamar na padaria agora.",1,RNN06-TESTE-035,violencia,medio,15,sintetico_etapa06
+RNN06-TESTE-036-0,O homem no caixa bateu na janela e jogou um copo na direção do vendedor.,0,RNN06-TESTE-036,violencia,medio,15,sintetico_etapa06
+RNN06-TESTE-036-1,"Joguei o copo porque esse vendedor é um verme. Vai querer outro, seu inútil?",1,RNN06-TESTE-036,violencia,medio,14,sintetico_etapa06
+RNN06-TESTE-037-0,o cara da van me chamou de v4gabunda e o resto do pessoal nem olhou,0,RNN06-TESTE-037,abreviacao,medio,15,sintetico_etapa06
+RNN06-TESTE-037-1,"v4gabunda, ninguém da van te aguenta, desce e vai arrumar outro lugar pra ficar incomodando",1,RNN06-TESTE-037,abreviacao,medio,15,sintetico_etapa06
+RNN06-TESTE-038-0,na travessia alguém soltou “f d p” pro ciclista e ele ficou olhando pro chão,0,RNN06-TESTE-038,abreviacao,medio,15,sintetico_etapa06
+RNN06-TESTE-038-1,"tu é f d p e pode ficar olhando pro chão msm, nem merece resposta",1,RNN06-TESTE-038,abreviacao,medio,15,sintetico_etapa06
+RNN06-TESTE-039-0,"Que inferno de alarme, tá disparando sem motivo na rua desde antes das cinco da manhã.",0,RNN06-TESTE-039,critica,medio,16,sintetico_etapa06
+RNN06-TESTE-039-1,"Esse alarme enche o saco, mas tua voz é ainda pior. Cala essa merda de boca.",1,RNN06-TESTE-039,critica,medio,16,sintetico_etapa06
+RNN06-TESTE-040-0,Um rapaz me pediu dinheiro três vezes e veio até o banco quando fui me afastar.,0,RNN06-TESTE-040,abordagem,medio,16,sintetico_etapa06
+RNN06-TESTE-040-1,"Pedi três vezes e tu deu as costas, seu lixo. Vê se aprende a olhar pra mim.",1,RNN06-TESTE-040,abordagem,medio,17,sintetico_etapa06
+RNN06-TESTE-041-0,Voltei da aula pela avenida e um homem de bicicleta me chamou de nojenta porque desviei dele. Eu não respondi e entrei na primeira loja que estava aberta.,0,RNN06-TESTE-041,ofensa_citada,longo,28,sintetico_etapa06
+RNN06-TESTE-041-1,"Te chamei de nojenta porque tu desviou de mim na avenida. Se tiver que falar de novo na porta da loja, vou repetir bem alto até todo mundo ouvir.",1,RNN06-TESTE-041,ofensa_citada,longo,29,sintetico_etapa06
+RNN06-TESTE-042-0,"Na hora de devolver o prato, escutei um cliente dizer que eu era burra e que ninguém precisava me obedecer. A pessoa do balcão veio perguntar se eu precisava de ajuda.",0,RNN06-TESTE-042,ofensa_citada,longo,31,sintetico_etapa06
+RNN06-TESTE-042-1,"Eu falei que tu é burra e que ninguém precisa te obedecer. Quero ver a pessoa do balcão te defender agora, repito na frente de quem estiver esperando.",1,RNN06-TESTE-042,ofensa_citada,longo,28,sintetico_etapa06
+RNN06-TESTE-043-0,"No caminho para o hospital, uma passageira me chamou de parasita e começou a comentar minha roupa. Troquei de banco. Ela continuou falando até descer no ponto final.",0,RNN06-TESTE-043,ofensa_citada,longo,28,sintetico_etapa06
+RNN06-TESTE-043-1,"Parasita, troca de banco à vontade que eu continuo falando da tua roupa. Vou repetir no caminho todo até chegar no ponto final e quero que tu passe vergonha.",1,RNN06-TESTE-043,ofensa_citada,longo,29,sintetico_etapa06
+RNN06-TESTE-044-0,Me chamaram de “f d p” no posto porque pedi para esperar junto do vigia. O sujeito continuou gesticulando e saiu antes de eu conseguir anotar a placa do carro.,0,RNN06-TESTE-044,ofensa_citada,longo,30,sintetico_etapa06
+RNN06-TESTE-044-1,"Te chamei de “f d p” na frente do vigia mesmo. Se aparecer outra vez no posto eu vou falar de novo, e pode anotar a placa que eu não ligo.",1,RNN06-TESTE-044,ofensa_citada,longo,31,sintetico_etapa06
+RNN06-TESTE-045-0,O corrimão da escada que sai na praça treme de um lado pro outro. Vi uma senhora desistir da descida e fui pela rua de trás pra chegar do outro lado.,0,RNN06-TESTE-045,infraestrutura,longo,31,sintetico_etapa06
+RNN06-TESTE-045-1,"Te vi com a mão no corrimão e só pensei como tu é ridícula. Desiste logo e pega a rua de trás, ninguém ali é obrigado a aguentar tua lerdeza.",1,RNN06-TESTE-045,infraestrutura,longo,30,sintetico_etapa06
+RNN06-TESTE-046-0,"Estavam lavando o terminal, mas a água acumulou atrás das catracas. Uma mulher perdeu o equilíbrio e caiu de lado. Duas pessoas precisaram apoiar ela para chegar até o banco.",0,RNN06-TESTE-046,infraestrutura,longo,30,sintetico_etapa06
+RNN06-TESTE-046-1,"Tu caiu na frente de todo mundo e ainda quer ajuda para chegar até o banco? Retardada. Vou contar para a fila inteira, para aprender a fazer menos cena nas catracas.",1,RNN06-TESTE-046,infraestrutura,longo,31,sintetico_etapa06
+RNN06-TESTE-047-0,A passagem de pedestres ficou bem apertada depois que colocaram os tapumes. Uma mãe com carrinho precisou esperar o pessoal sair da loja pra conseguir passar pela calçada de novo.,0,RNN06-TESTE-047,infraestrutura,longo,30,sintetico_etapa06
+RNN06-TESTE-047-1,Tu parou com esse carrinho bem na hora que eu ia passar. Que estorvo de gente. Sai logo da calçada e para de achar que alguém se importa com tua demora.,1,RNN06-TESTE-047,infraestrutura,longo,31,sintetico_etapa06
+RNN06-TESTE-048-0,Entrou água pelo teto do ponto e a cobertura deixou de servir de abrigo. A fila se espalhou pra debaixo das marquises e ninguém conseguia ver se o ônibus tinha chegado.,0,RNN06-TESTE-048,infraestrutura,longo,31,sintetico_etapa06
+RNN06-TESTE-048-1,Uma anta como tu fica reclamando da cobertura e não faz ideia do ônibus que tem de pegar. Vai tomar chuva longe daqui antes que eu te xingue na frente da fila toda.,1,RNN06-TESTE-048,infraestrutura,longo,33,sintetico_etapa06
+RNN06-TESTE-049-0,"Ao chegar perto da fila de entrada, um rapaz ficou comentando meu peito. Eu pedi para ele parar e falei com a moça da portaria, que deixou eu esperar do lado de dentro.",0,RNN06-TESTE-049,assedio,longo,33,sintetico_etapa06
+RNN06-TESTE-049-1,"Comentei do teu peito mesmo. Vai falar com a moça da portaria, mas quero ver tu ficar na fila sem ouvir piada. Se eu passar de novo repito na tua cara.",1,RNN06-TESTE-049,assedio,longo,31,sintetico_etapa06
+RNN06-TESTE-050-0,"A pessoa que estava vendendo ingresso perguntou meu número várias vezes, não respeitou quando falei que não queria dar e tentou pegar no meu ombro. Fiquei com medo e fui embora.",0,RNN06-TESTE-050,assedio,longo,31,sintetico_etapa06
+RNN06-TESTE-050-1,"Te pedi o número e insisti porque quis. Tu é uma metida que se acha demais pra dar conversa. Vai embora, ninguém precisa de alguém igual a ti esperando ingresso aqui.",1,RNN06-TESTE-050,assedio,longo,31,sintetico_etapa06
+RNN06-TESTE-051-0,"Saí do prédio perto do almoço e vi a mesma moto parada nas duas esquinas seguintes. Entrei na copiadora, avisei o rapaz do caixa e esperei alguém pra sair comigo.",0,RNN06-TESTE-051,perseguicao,longo,30,sintetico_etapa06
+RNN06-TESTE-051-1,Eu parei a moto nas duas esquinas porque gostei de ver tu com medo. Entra na copiadora à vontade. Quero que fique olhando pra trás até o rapaz do caixa sair contigo.,1,RNN06-TESTE-051,perseguicao,longo,32,sintetico_etapa06
+RNN06-TESTE-052-0,"Eu parei para amarrar o tênis na mureta e reparei que o homem parou também. Quando fiz a conversão ele fez junto, então pedi ajuda na avenida antes de atravessar.",0,RNN06-TESTE-052,perseguicao,longo,30,sintetico_etapa06
+RNN06-TESTE-052-1,"Parei na mureta porque tu tava ali e virei junto de propósito. Se quiser pode pedir ajuda na avenida. Quero que tu chore de medo antes de atravessar, sua palhaça.",1,RNN06-TESTE-052,perseguicao,longo,30,sintetico_etapa06
+RNN06-TESTE-053-0,"O homem deu um empurrão no entregador no meio do atravessamento, gritou que ele era um lixo e foi embora. O entregador sentou na mureta e alguém ficou com ele.",0,RNN06-TESTE-053,violencia,longo,30,sintetico_etapa06
+RNN06-TESTE-053-1,"Eu te empurrei porque tu é um lixo e ficou parado no atravessamento. Pode sentar na mureta e chorar o quanto quiser, vou gritar de novo se tu aparecer na minha frente.",1,RNN06-TESTE-053,violencia,longo,32,sintetico_etapa06
+RNN06-TESTE-054-0,Uma moça esbarrou no sujeito e ele jogou as coisas dela no chão. Ela pediu para alguém ficar ali enquanto recolhia a bolsa perto da escadaria de acesso.,0,RNN06-TESTE-054,violencia,longo,28,sintetico_etapa06
+RNN06-TESTE-054-1,"Joguei tuas coisas no chão porque tu ficou no meu caminho. Recolhe a bolsa e vai embora, sua desgraçada. Quero que todo mundo na escadaria veja a vergonha que tu passou.",1,RNN06-TESTE-054,violencia,longo,31,sintetico_etapa06
+RNN06-TESTE-055-0,Um cara me apontou o dedo na lotação e falou que eu ia me arrepender se chamasse o cobrador. Quando a porta abriu eu desci e pedi ajuda no comércio.,0,RNN06-TESTE-055,ameaca_relatada,longo,30,sintetico_etapa06
+RNN06-TESTE-055-1,"Se tu chamar o cobrador vai se arrepender, sua incompetente. Pode descer e correr pro comércio quando a porta abrir. Vou dizer pro pessoal que tu baixou a cabeça e saiu chorando.",1,RNN06-TESTE-055,ameaca_relatada,longo,32,sintetico_etapa06
+RNN06-TESTE-056-0,O rapaz atrás do carrinho de feira falou que pegaria a mulher lá fora se ela voltasse a reclamar. A mulher esperou as colegas e elas saíram juntas pela outra porta.,0,RNN06-TESTE-056,ameaca_relatada,longo,31,sintetico_etapa06
+RNN06-TESTE-056-1,"Se você voltar a reclamar eu te pego lá fora, sua covarde. Espera as colegas e sai pela outra porta mesmo. Quero ver você arrumar coragem de voltar aqui com essa cara.",1,RNN06-TESTE-056,ameaca_relatada,longo,32,sintetico_etapa06
+RNN06-TESTE-057-0,"Tá um inferno esperar aqui sem cobertura, principalmente com a chuva de lado. Um grupo ficou na saída do estacionamento e precisou sair correndo quando o portão começou a subir.",0,RNN06-TESTE-057,critica,longo,30,sintetico_etapa06
+RNN06-TESTE-057-1,"Tá um inferno ouvir tu reclamar de novo da cobertura. Sai daqui, sua burra. Já tem um grupo no estacionamento que cansou de ouvir você abrir essa boca no meio da fila.",1,RNN06-TESTE-057,critica,longo,32,sintetico_etapa06
+RNN06-TESTE-058-0,"Pedi ao cobrador onde ficava o ponto para a volta e ele ignorou duas vezes. Um passageiro me respondeu, mas o ônibus parou num lugar sem placa e eu tive de perguntar de novo.",0,RNN06-TESTE-058,transporte,longo,34,sintetico_etapa06
+RNN06-TESTE-058-1,"Cobrador imprestável, você ouviu e fingiu que não era contigo. Vou fazer questão de repetir pra todo passageiro que chegar ao ponto que nem uma pergunta simples tu consegue responder.",1,RNN06-TESTE-058,transporte,longo,30,sintetico_etapa06
+RNN06-TESTE-059-0,O sujeito do caminhão me disse “vc é um m3rda” pela janela. Deu marcha à ré e fechou minha saída por um tempo. Assim que liberou eu saí e anotei o horário.,0,RNN06-TESTE-059,abreviacao,longo,32,sintetico_etapa06
+RNN06-TESTE-059-1,"Vc é um m3rda e eu falei pela janela pra todo mundo ouvir. Se aparecer na saída de novo eu repito, anota o horário aí e posta pra ver se alguém te dá atenção.",1,RNN06-TESTE-059,abreviacao,longo,34,sintetico_etapa06
+RNN06-TESTE-060-0,"Voltei pela lateral da quadra, mas tinha um sujeito rondando a porta e olhando pela fresta. Achei melhor atravessar e avisar as pessoas que ainda vinham do lado de lá.",0,RNN06-TESTE-060,alerta,longo,30,sintetico_etapa06
+RNN06-TESTE-060-1,"Eu vi tu olhando pela fresta e quero que saia daqui antes que eu comece a gritar, sua vadia. Vou avisar as pessoas da quadra pra não chegarem perto da tua cara.",1,RNN06-TESTE-060,alerta,longo,32,sintetico_etapa06

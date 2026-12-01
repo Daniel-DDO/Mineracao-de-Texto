@@ -1,0 +1,4 @@
+modelo_a,modelo_b,metrica,diferenca,ic95_inf,ic95_sup,grupos
+awd_lstm_final,awd_lstm_v4,macro_f1,0.2079028425411225,0.1277822503106515,0.2891193542414513,60
+awd_lstm_final,awd_lstm_v4,fpr,-0.3666666666666667,-0.4833333333333334,-0.25,60
+awd_lstm_final,awd_lstm_v4,recall,-0.05,-0.15,0.0499999999999999,60
