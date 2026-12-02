@@ -76,14 +76,15 @@ O repositório contém os notebooks utilizados nos experimentos, arquivos relaci
 |`TogetHER_AWD_LSTM_Treino_e_Avaliacao` | Arquivos utilizados nos experimentos com AWD-LSTM |
 
 ## Resultados e conclusões
+O experimento mostrou que o BERTimbau apresentou o melhor desempenho entre os modelos avaliados na classificação de relatos tóxicos do TogetHER. No teste reservado, os quatro modelos alcançaram Macro-F1 acima de 98%. As diferenças se tornaram mais evidentes nos conjuntos de desafio. No desafio 90/10, o BERTimbau obteve Macro-F1 de 100%, enquanto o LightGBM, o Naive Bayes e a AWD-LSTM alcançaram, respectivamente, 44,2%, 21,5% e 7,4%. No teste focal, o BERTimbau atingiu 96,9%, seguido pelo LightGBM com 60,0%, pelo Naive Bayes com 55,9% e pela AWD-LSTM com 37,7%.
 
-Os experimentos demonstraram que um desempenho elevado no conjunto de teste reservado não garante boa generalização para dados diferentes dos utilizados no treinamento.
+Os resultados também evidenciaram dificuldades distintas entre os modelos. No desafio 90/10, a AWD-LSTM e o Naive Bayes apresentaram taxas de falsos positivos de 100% e 83,3%, respectivamente, classificando muitos relatos legítimos como tóxicos. No teste focal, o LightGBM teve uma taxa menor de falsos positivos, de 12,5%, mas identificou apenas 37,5% dos relatos tóxicos. Portanto, o BERTimbau apresentou maior equilíbrio nesses cenários, com recall tóxico de 100% nos dois conjuntos e apenas um falso positivo no teste focal.
 
-O LightGBM apresentou macro-F1 de **99,5%** no teste reservado, mas obteve resultados inferiores nos conjuntos de desafio, indicando dificuldades de generalização.
+Para verificar as diferenças de desempenho, foi aplicado um teste de permutação por grupos, com correção de Holm para as comparações múltiplas. No teste reservado, as diferenças entre o BERTimbau e cada um dos demais modelos não foram estatisticamente significativas ao nível de 5%. No desafio 90/10 e no teste focal, os resultados foram significativos a favor do BERTimbau nas três comparações. A versão da AWD-LSTM usada nessa comparação foi a obtida após a adaptação ao domínio, anterior ao ajuste final por pares divergentes.
 
-O estudo destaca a importância de avaliar não apenas o desempenho geral dos modelos, mas também a taxa de falsos positivos e a capacidade de identificar relatos tóxicos.
+Um aprendizado do projeto foi a dificuldade de traduzir a política de rotulagem do TogetHER em exemplos de treinamento e em decisões automáticas. O modelo precisa identificar conteúdo ofensivo considerando a finalidade do relato. Uma descrição de assédio, ameaça ou violência pode ser legítima, enquanto uma mensagem composta por xingamentos direcionados a outra pessoa pode ser tóxica. A tarefa, portanto, exige avaliar o contexto e a função das palavras no relato.
 
-Em aplicações de segurança, é fundamental evitar que denúncias legítimas sejam bloqueadas indevidamente.
+Os resultados favorecem o BERTimbau entre as alternativas testadas para o TogetHER. Os conjuntos de desafio são pequenos e sintéticos, e o teste reservado compartilha alguns grupos de localização com o treino. Assim, a avaliação com relatos reais e diversificados será necessária para verificar como a política de rotulagem se comporta no uso do aplicativo.
 
 ---
 
